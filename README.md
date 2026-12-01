@@ -9,7 +9,9 @@ It allows users to upload datasets, explore data, clean and preprocess informati
 ## 🚀 Live Application
 
 **Try ML AutoPilot:** https://ml-autopilot-app-cdnruazop4spqpmeqxkhs9.streamlit.app/
+## 📸 Application Preview
 
+![ML AutoPilot Dashboard](dashboard.png)
 ## ✨ Key Features
 
 The application provides nine workflow modules:

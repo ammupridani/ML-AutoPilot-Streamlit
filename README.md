@@ -8,7 +8,7 @@ It allows users to upload datasets, explore data, clean and preprocess informati
 
 ## 🚀 Live Application
 
-**Try ML AutoPilot:** PASTE_YOUR_STREAMLIT_APP_LINK_HERE
+**Try ML AutoPilot:** https://ml-autopilot-app-cdnruazop4spqpmeqxkhs9.streamlit.app/
 
 ## ✨ Key Features
 

@@ -11,7 +11,30 @@ It allows users to upload datasets, explore data, clean and preprocess informati
 **Try ML AutoPilot:** https://ml-autopilot-app-cdnruazop4spqpmeqxkhs9.streamlit.app/
 ## 📸 Application Preview
 
+## 📸 Application Screenshots
+
+### Main Dashboard
 ![ML AutoPilot Dashboard](dashboard.png)
+
+### Application Workflow
+
+![Screenshot 1](<Screenshot 2026-12-01 221623.png>)
+![Screenshot 2](<Screenshot 2026-12-01 221706.png>)
+![Screenshot 3](<Screenshot 2026-12-01 221827.png>)
+![Screenshot 4](<Screenshot 2026-12-01 221938.png>)
+![Screenshot 5](<Screenshot 2026-12-01 222051.png>)
+![Screenshot 6](<Screenshot 2026-12-01 222141.png>)
+![Screenshot 7](<Screenshot 2026-12-01 223618.png>)
+![Screenshot 8](<Screenshot 2026-12-01 223652.png>)
+![Screenshot 9](<Screenshot 2026-12-01 223758.png>)
+![Screenshot 10](<Screenshot 2026-12-01 223826.png>)
+![Screenshot 11](<Screenshot 2026-12-01 224023.png>)
+![Screenshot 12](<Screenshot 2026-12-01 224108.png>)
+![Screenshot 13](<Screenshot 2026-12-01 224144.png>)
+![Screenshot 14](<Screenshot 2026-12-01 224219.png>)
+![Screenshot 15](<Screenshot 2026-12-01 224239.png>)
+![Screenshot 16](<Screenshot 2026-12-01 224307.png>)
+![Screenshot 17](<Screenshot 2026-12-01 224324.png>)
 ## ✨ Key Features
 
 The application provides nine workflow modules:
